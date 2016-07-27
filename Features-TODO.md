@@ -26,7 +26,7 @@
 ### TODO: 
 1. Desktop Application.
 2. Mobile Application. 
-3. SMS Factor Authication. Using [http://www.tech-faq.com/how-to-send-text-messages-free.html](this)] As reference.
+3. SMS Factor Authication. Using [this](http://www.tech-faq.com/how-to-send-text-messages-free.html) As reference.
 4. Global Groups
 5. Reporting Groups
 6. Pull data off of Gravatar 
