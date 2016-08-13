@@ -60,7 +60,7 @@ I need more ideas!!!
 
 * * *
 
-# # # v1.4.0 Finished:
+### v1.4.0 Finished:
 
 + Choose who to post to. Example(Everyone, following, friends. private)
 + Cache // Under Development
@@ -73,7 +73,7 @@ I need more ideas!!!
 
 * * *
 
-# # # Other version: 
+### Other version: 
 + News                    // TODO
 + Donate                  // TODO
 + Trending                // TODO
