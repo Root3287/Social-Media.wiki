@@ -33,3 +33,49 @@
 7. Group Admin/Mods
 
 I need more ideas!!!
+
+* * *
+
+### Current TODO:
++ Add Home Location             // Need to be added in settings
++ Date of Birth                 // Need to be added in settings
++ Gender                        // Need to be added in settings
++ About Me                      // Need added to UserCP
++ Hash Tagging                  // TODO
++ Acheivement                   // TODO
++ Appeal                        // TODO
++ Redirect to appeal if banned  // TODO
++ About this page for guest     // TODO
++ Custom Meta                   // TODO
++ Back-up code Auth             // TODO
++ Time of post
++ Instant Messaging (DM)        // TODO
++ Banner                        // TODO
++ Groups                        // TODO
++ A year ago                    // TODO
++ Event page                    // TODO
++ Custom Pages                  // TODO
++ Custom Group                  // TODO
++ Labels                        // TODO
+
+* * *
+
+# # # v1.4.0 Finished:
+
++ Choose who to post to. Example(Everyone, following, friends. private)
++ Cache // Under Development
++ Added Page Timer
++ Added Language Support
++ Added Favicon.ico
++ Added Translation API
++ SMS Factor Auth
++ Add Bio
+
+* * *
+
+# # # Other version: 
++ News                    // TODO
++ Donate                  // TODO
++ Trending                // TODO
++ Save to draft           // TODO
++ Repost                  // TODO
