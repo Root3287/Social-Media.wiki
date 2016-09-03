@@ -79,3 +79,26 @@ I need more ideas!!!
 + Trending                // TODO
 + Save to draft           // TODO
 + Repost                  // TODO
+
+* * *
+
+### Removed from v1.4.0
++ A year ago                            // TODO: in another release
++ Event page                          // TODO: In another release
++ Custom Pages                     //TODO: In another release
++ Custom Group                     // TODO: In another release
++ Labels                                  // TODO: In another release
++ Groups                                  // TODO: In another release
++ Instant Messaging (DM)      // TODO: In another release
++ Back-up code Auth               // TODO: In another release
++ Repost                                   //TODO: In another release
++ Save to draft                         // TODO: In another release
++ Trending                        // TODO: In another release
++ Hash Tagging                // TODO: In abouther release
++ Acheivement                 // TODO: In another release
++ Appeal                           // TODO: In another release
++ News                              // TODO: In another release
++ Donate                           // TODO: In  another release
++ Redirect to appeal if banned // TODO: In another release
++ About this page for guest     // TODO
++ Custom Meta                         //TODO
