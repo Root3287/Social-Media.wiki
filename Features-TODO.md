@@ -104,3 +104,7 @@ I need more ideas!!!
 + Custom Meta                         //TODO
 
 http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
+
++ Custom css for users.
++ Search for media.
++ Content for the video/picture. Describing it.
